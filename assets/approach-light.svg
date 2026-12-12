@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 245" width="1200" height="245" role="img" aria-label="How I build AI systems: Agentic Workflows, Tool and Function Calling, Full-Stack Delivery, Applied LLM Systems">
+  <defs>
+    <linearGradient id="ap-bg-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <clipPath id="ap-clip-l">
+      <rect width="1200" height="245" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#ap-clip-l)">
+    <rect width="1200" height="245" fill="url(#ap-bg-l)"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="243.5" rx="11.5" fill="none" stroke="#D0D7DE" stroke-width="1.2"/>
+
+    <!-- Vertical Column Dividers -->
+    <line x1="300" y1="24" x2="300" y2="221" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="600" y1="24" x2="600" y2="221" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="900" y1="24" x2="900" y2="221" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Column 1 -->
+    <g transform="translate(30, 30)">
+      <g transform="translate(0, 6)">
+        <line x1="12" y1="22" x2="94" y2="22" stroke="#CBD5E1" stroke-width="1.6"/>
+        <circle cx="12" cy="22" r="6" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.8"/>
+        <circle cx="53" cy="22" r="8" fill="#EFF6FF" stroke="#0284C7" stroke-width="2"/>
+        <circle cx="53" cy="22" r="2.8" fill="#0284C7"/>
+        <circle cx="94" cy="22" r="6" fill="#FFFFFF" stroke="#059669" stroke-width="1.8"/>
+      </g>
+      <text x="0" y="78" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700">Agentic Workflows</text>
+      <text x="0" y="106" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">
+        <tspan x="0" dy="0">Break ambiguous goals into</tspan>
+        <tspan x="0" dy="20">multi-step agent pipelines with</tspan>
+        <tspan x="0" dy="20">clear state transitions and</tspan>
+        <tspan x="0" dy="20">predictable behavior.</tspan>
+      </text>
+    </g>
+
+    <!-- Column 2 -->
+    <g transform="translate(330, 30)">
+      <g transform="translate(0, 6)">
+        <path d="M 20 8 C 12 8, 12 16, 12 22 C 12 28, 12 36, 20 36" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linecap="round"/>
+        <path d="M 78 8 C 86 8, 86 16, 86 22 C 86 28, 86 36, 78 36" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linecap="round"/>
+        <line x1="28" y1="22" x2="70" y2="22" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="3 3"/>
+        <rect x="37" y="13" width="24" height="18" rx="4" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.6"/>
+        <circle cx="49" cy="22" r="2.8" fill="#4F46E5"/>
+      </g>
+      <text x="0" y="78" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700">Tool &amp; Function Calling</text>
+      <text x="0" y="106" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">
+        <tspan x="0" dy="0">Connect LLMs to live APIs,</tspan>
+        <tspan x="0" dy="20">databases, and business logic</tspan>
+        <tspan x="0" dy="20">through structured schemas</tspan>
+        <tspan x="0" dy="20">and controlled actions.</tspan>
+      </text>
+    </g>
+
+    <!-- Column 3 -->
+    <g transform="translate(630, 30)">
+      <g transform="translate(0, 4)">
+        <polygon points="48,4 88,16 48,28 8,16" fill="#ECFDF5" stroke="#059669" stroke-width="1.6"/>
+        <polyline points="8,26 48,38 88,26" fill="none" stroke="#0284C7" stroke-width="1.6" stroke-linejoin="round"/>
+        <polyline points="8,36 48,48 88,36" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-linejoin="round"/>
+      </g>
+      <text x="0" y="78" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700">Full-Stack Delivery</text>
+      <text x="0" y="106" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">
+        <tspan x="0" dy="0">Ship complete, responsive web</tspan>
+        <tspan x="0" dy="20">products end to end using</tspan>
+        <tspan x="0" dy="20">Next.js, TypeScript, Node.js,</tspan>
+        <tspan x="0" dy="20">PostgreSQL, and Prisma.</tspan>
+      </text>
+    </g>
+
+    <!-- Column 4 -->
+    <g transform="translate(930, 30)">
+      <g transform="translate(0, 4)">
+        <polygon points="48,5 76,44 20,44" fill="#EFF6FF" stroke="#0284C7" stroke-width="1.8" stroke-linejoin="round"/>
+        <line x1="6" y1="28" x2="34" y2="28" stroke="#64748B" stroke-width="1.5"/>
+        <line x1="62" y1="22" x2="96" y2="14" stroke="#0284C7" stroke-width="1.5"/>
+        <line x1="65" y1="28" x2="96" y2="28" stroke="#4F46E5" stroke-width="1.5"/>
+        <line x1="68" y1="34" x2="96" y2="42" stroke="#059669" stroke-width="1.5"/>
+        <circle cx="48" cy="30" r="3" fill="#0284C7"/>
+      </g>
+      <text x="0" y="78" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700">Applied LLM Systems</text>
+      <text x="0" y="106" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">
+        <tspan x="0" dy="0">Combine Claude, Gemini, and</tspan>
+        <tspan x="0" dy="20">ChatGPT APIs with focused</tspan>
+        <tspan x="0" dy="20">prompt engineering for real,</tspan>
+        <tspan x="0" dy="20">user-centered software value.</tspan>
+      </text>
+    </g>
+  </g>
+</svg>
